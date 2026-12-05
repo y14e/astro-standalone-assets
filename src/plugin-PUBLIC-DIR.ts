@@ -49,7 +49,7 @@ export function standaloneAssetsPlugin(options: Partial<Options>): Plugin {
         log: () => logger('stylesheet updated.', '35'),
         srcDir: path.resolve('src', trim(options.stylesheet.srcDir)),
       },
-    ],
+    ] as const,
   };
 
   async function compileScript(pathName: string): Promise<string> {
